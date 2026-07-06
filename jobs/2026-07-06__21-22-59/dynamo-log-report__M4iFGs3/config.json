@@ -1,9 +1,0 @@
-{
-    "task": {
-        "path": "log-report/dynamo-log-report",
-        "source": "log-report"
-    },
-    "trial_name": "dynamo-log-report__M4iFGs3",
-    "trials_dir": "jobs/2026-07-06__21-22-59",
-    "job_id": "43b59db5-e398-46d1-beac-66f2fddcab0b"
-}
