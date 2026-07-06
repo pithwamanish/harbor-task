@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py ..F                                             [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_report_has_expected_values ________________________
+
+    def test_report_has_expected_values():
+        """Verifies criterion 3: the report contains the expected counts and top path."""
+        payload = json.loads(REPORT_PATH.read_text())
+>       assert payload["total_requests"] == 6
+E       assert 5 == 6
+
+/tests/test_outputs.py:21: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_report_exists
+PASSED ../tests/test_outputs.py::test_report_has_expected_schema
+FAILED ../tests/test_outputs.py::test_report_has_expected_values - assert 5 == 6
+========================= 1 failed, 2 passed in 0.17s ==========================

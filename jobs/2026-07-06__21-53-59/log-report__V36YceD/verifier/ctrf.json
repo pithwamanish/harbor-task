@@ -1,0 +1,33 @@
+{
+  "results": {
+    "tool": {
+      "name": "pytest",
+      "version": "8.4.1"
+    },
+    "summary": {
+      "tests": 3,
+      "passed": 3,
+      "failed": 0,
+      "error": 0,
+      "skipped": 0,
+      "passedPercent": 100,
+      "pending": 0,
+      "other": 0,
+      "duration": 0
+    },
+    "tests": [
+      {
+        "name": "tests/test_outputs.py::test_report_exists",
+        "status": "passed"
+      },
+      {
+        "name": "tests/test_outputs.py::test_report_has_expected_schema",
+        "status": "passed"
+      },
+      {
+        "name": "tests/test_outputs.py::test_report_has_expected_values",
+        "status": "passed"
+      }
+    ]
+  }
+}

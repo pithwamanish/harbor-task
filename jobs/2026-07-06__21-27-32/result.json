@@ -1,0 +1,37 @@
+{
+    "id": "87827840-7ac5-4031-8c4e-69b513008994",
+    "started_at": "2026-07-06T21:27:32.709271",
+    "updated_at": "2026-07-06T21:27:58.302599",
+    "finished_at": "2026-07-06T21:27:58.302599",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "nop__log-report": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {},
+                "exception_stats": {
+                    "RewardFileNotFoundError": [
+                        "dynamo-log-report__NoCwEWS"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}
